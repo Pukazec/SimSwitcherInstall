@@ -1,32 +1,27 @@
-# Step 1 — Download
- 
-1. Go to the [Sim Switcher GitHub repository](https://github.com)
-2. Click the green **`< > Code`** button near the top right
-3. Select **Download ZIP** from the dropdown menu
- 
----
- 
-## Step 2 — Extract
- 
-1. Locate the downloaded `.zip` file (usually in your **Downloads** folder)
-2. Move it to the folder where you want Sim Switcher to live
-3. Right-click the `.zip` file and select **Extract All...**, then confirm
- 
-> 💡 **Tip:** Choose a permanent location before extracting — moving the folder after installation may cause issues.
- 
----
- 
-## Step 3 — Install
- 
-1. Open the extracted folder
-2. Double-click the **`.bat`** file to run it
-3. If Windows shows a security warning, click **More info → Run anyway**
- 
-The installer will take care of the rest. You're all set! 🎉
- 
----
- 
-## Troubleshooting
- 
-- **The `.bat` file doesn't run** — Make sure you fully extracted the ZIP. Running files directly inside a ZIP archive won't work.
-- **Windows blocks the file** — This is normal for unsigned scripts. Click **More info** on the warning popup, then **Run anyway**.
+# SimSwitcher downloads
+
+Windows installer for SimSwitcher, the PC app that connects the SimSwitcher desk control box to Windows
+(display layout, volume, output device and macro keys).
+
+**[Download the latest version](https://github.com/Pukazec/SimSwitcherInstall/releases/latest)**
+
+## Installing
+
+Requires 64-bit Windows 10 or newer.
+
+1. Download `SimSwitcher-Setup-<version>.exe` from the release page and run it.
+   It isn't code-signed yet, so Windows SmartScreen may warn about an unknown publisher:
+   choose **More info**, then **Run anyway**.
+2. Connect the box over USB. The app finds it on its own.
+3. The SimSwitcher icon next to the clock shows the connection status.
+
+The app starts automatically when you log in. To update, run the newer installer over the old version.
+To uninstall, use _Settings → Apps_.
+
+## Publishing a release
+
+Installers are attached to GitHub Releases and are ignored by git.
+
+1. Copy `SimSwitcher-Setup-<version>.exe` from the main repo's `dist\` folder into this folder.
+2. Open [New release](https://github.com/Pukazec/SimSwitcherInstall/releases/new) and create the tag `v<version>` on `main`.
+3. Attach the installer, write the release notes, and publish it as the latest release.
