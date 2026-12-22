@@ -16,7 +16,7 @@ Requires 64-bit Windows 10 or newer.
 3. The SimSwitcher icon next to the clock shows the connection status.
 
 The app starts automatically when you log in. To update, run the newer installer over the old version.
-To uninstall, use *Settings → Apps*.
+To uninstall, use _Settings → Apps_.
 
 ## Publishing a release
 
